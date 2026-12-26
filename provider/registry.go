@@ -3,8 +3,10 @@ package provider
 import (
 	"errors"
 	"fmt"
+	"maps"
 	"reflect"
 	"regexp"
+	"slices"
 	"strings"
 	"sync"
 )
@@ -104,6 +106,18 @@ func (r *Registry) Lookup(name string) (Provider, bool) {
 
 	implementation, exists := r.providers[name]
 	return implementation, exists
+}
+
+// Names lists all provider names in stable order.
+func (r *Registry) Names() []string {
+	r.mu.RLock()
+	defer r.mu.RUnlock()
+	return slices.Sorted(maps.Keys(r.providers))
+}
+
+// Names lists the compiled providers in stable order.
+func Names() []string {
+	return defaultRegistry.Names()
 }
 
 // Resolve returns the selected provider or a stable error that is safe to

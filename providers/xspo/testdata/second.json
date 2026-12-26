@@ -1,0 +1,513 @@
+{
+  "total": 197,
+  "page": {
+    "last": 17,
+    "limit": 12,
+    "current": 2,
+    "next": 3,
+    "prev": 1
+  },
+  "items": [
+    {
+      "key": "65615",
+      "name": "Revent L HD Photo black",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-l-hd-photo-black-175060"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/55/b7/d0/26_revent-l-hd-photo_AN5107092.jpg"
+        }
+      ],
+      "price": {
+        "amount": 13995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 17000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 13995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 17000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65614",
+      "name": "Revent M HD maven",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-m-hd-maven-175054"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/b4/b4/34/26_revent-m-hd_AN5107120.jpg"
+        }
+      ],
+      "price": {
+        "amount": 9995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 13000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 9995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 13000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65613",
+      "name": "Revent M HD concrete",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-m-hd-concrete-175053"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/19/27/65/26_revent-m-hd_AN5107118.jpg"
+        }
+      ],
+      "price": {
+        "amount": 9995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 13000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 9995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 13000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65612",
+      "name": "Revent M HD black",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-m-hd-black-175052"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/a8/64/58/26_revent-m-hd_AN5107112.jpg"
+        }
+      ],
+      "price": {
+        "amount": 9995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 13000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 9995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 13000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65611",
+      "name": "Revent L HD maverick",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-l-hd-maverick-175051"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/61/2a/08/26_revent-l-hd_AN5107106_1.jpg"
+        }
+      ],
+      "price": {
+        "amount": 9995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 13000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 9995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 13000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65609",
+      "name": "Revent L HD black",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-l-hd-black-175049"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/0c/b7/04/26_revent-l-hd_AN5107100.jpg"
+        }
+      ],
+      "price": {
+        "amount": 9995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 13000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 9995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 13000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65610",
+      "name": "Revent L HD concrete",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-l-hd-concrete-175050"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/86/3f/85/26_revent-l-hd_AN5107106.jpg"
+        }
+      ],
+      "price": {
+        "amount": 9995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 13000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 9995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 13000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65608",
+      "name": "Revent L Stereo red tension",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-l-stereo-red-tension-175048"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/d8/f1/57/26_revent-l-stereo_AN5107130.jpg"
+        }
+      ],
+      "price": {
+        "amount": 7995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 10000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 7995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 10000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65607",
+      "name": "Revent L Stereo black",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-l-stereo-black-175045"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/65/e5/d4/26_revent-l-stereo_AN5107124.jpg"
+        }
+      ],
+      "price": {
+        "amount": 7995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 10000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 7995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 10000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65577",
+      "name": "Redster red tension",
+      "link": {
+        "href": "https://www.xspo.de/atomic-redster-red-tension-174847"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/7a/df/0c/26_redster_AJ5005948.jpg"
+        }
+      ],
+      "price": {
+        "amount": 4495,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 5000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65575",
+      "name": "Redster X teal tension",
+      "link": {
+        "href": "https://www.xspo.de/atomic-redster-x-teal-tension-174836"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/53/c7/2c/26_redster-x_AJ5005950.jpg"
+        }
+      ],
+      "price": {
+        "amount": 4495,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 5000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 4495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 5000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65574",
+      "name": "Cloud Lite white",
+      "link": {
+        "href": "https://www.xspo.de/atomic-cloud-lite-white-174824"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/fa/a2/be/26_cloud-lite_AJ5005972.jpg"
+        }
+      ],
+      "price": {
+        "amount": 3495,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 4000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 3495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 4000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 3495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 4000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 3495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 4000,
+            "scales": []
+          }
+        },
+        {
+          "price": {
+            "amount": 3495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 4000,
+            "scales": []
+          }
+        }
+      ]
+    }
+  ]
+}

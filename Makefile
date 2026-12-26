@@ -64,3 +64,21 @@ quality:
 
 tidy:
 	go mod tidy
+
+MCP_HOST ?= kostyay@yad2watch.tail29f21e.ts.net
+MCP_DEPLOY_DIR ?= /home/kostyay/app/commerce-mcp
+MCP_USAGE_SINCE ?= 168h
+
+.PHONY: deploy-mcp mcp-usage
+
+deploy-mcp:
+	@set -eu; \
+	package=$$(mktemp -d); trap 'rm -rf "$$package"' EXIT; \
+	CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath -o "$$package/ecom" .; \
+	cp deploy/Dockerfile deploy/compose.yml deploy/.dockerignore "$$package"; \
+	tar -C "$$package" -cf - ecom Dockerfile compose.yml .dockerignore | \
+		ssh "$(MCP_HOST)" 'set -eu; umask 077; mkdir -p "$(MCP_DEPLOY_DIR)"; cd "$(MCP_DEPLOY_DIR)"; tar -xf -; docker compose --env-file /dev/null -p commerce-mcp up -d --build --wait'
+
+mcp-usage:
+	@logs=$$(ssh "$(MCP_HOST)" 'docker logs --since "$(MCP_USAGE_SINCE)" commerce-mcp-mcp-1') && \
+		printf '%s\n' "$$logs" | jq -Rrs -f deploy/usage.jq

@@ -8,13 +8,16 @@ import (
 	"fmt"
 	"io"
 	"log/slog"
+	"os/signal"
 	"strconv"
 	"strings"
 	"sync"
+	"syscall"
 
 	coreapp "github.com/kostyay/ecom/internal/app"
 	"github.com/kostyay/ecom/internal/config"
 	"github.com/kostyay/ecom/internal/logging"
+	hostedmcp "github.com/kostyay/ecom/internal/mcp"
 	"github.com/kostyay/ecom/internal/output"
 	"github.com/kostyay/ecom/internal/version"
 	"github.com/kostyay/ecom/provider"
@@ -136,9 +139,23 @@ func (app *application) newRootCommand(stdout, stderr io.Writer) *cobra.Command 
 		newVersionCommand(), app.newProviderCommand(), app.newSearchCommand(),
 		app.newCategoriesCommand(), app.newCategoryItemsCommand(),
 		app.newBrandsCommand(), app.newBrandItemsCommand(), app.newDealsCommand(),
-		app.newFiltersCommand(), app.newItemCommand(), app.newCacheCommand(),
+		app.newFiltersCommand(), app.newItemCommand(), app.newCacheCommand(), app.newMCPCommand(),
 	)
 
+	return cmd
+}
+
+func (app *application) newMCPCommand() *cobra.Command {
+	var listen string
+	cmd := &cobra.Command{
+		Use: "mcp", Short: "Serve the Cloudflare Access protected MCP endpoint", Args: cobra.NoArgs,
+		RunE: func(cmd *cobra.Command, _ []string) error {
+			ctx, stop := signal.NotifyContext(cmd.Context(), syscall.SIGINT, syscall.SIGTERM)
+			defer stop()
+			return hostedmcp.Serve(ctx, listen, app.settings, app.serviceFactory, app.logger)
+		},
+	}
+	cmd.Flags().StringVar(&listen, "listen", "127.0.0.1:8000", "HTTP listen address")
 	return cmd
 }
 

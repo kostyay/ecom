@@ -21,6 +21,7 @@ ecom provider help yt-industries
 ecom provider help propain
 ecom provider help canyon
 ecom provider help wallapop
+ecom provider help xspo
 ```
 
 Provider help is the source of truth for capabilities, filter keys, sort values, markets, page sizes, access limits, and known warnings.
@@ -74,6 +75,15 @@ ECOM_MARKET_COUNTRY=ES ecom search "spectral" --provider canyon
 These Providers return EUR prices excluding shipping. Other requested currencies produce `currency_unavailable`; no conversion is performed. Starting prices have `starting_price: true` under the item's provider namespace in `provider_data`. They do not represent a final configured bike price. Listing stock does not guarantee availability of a selected size or color. YT products without a published SEO link can have an ID and price but no URL.
 
 All three support search only: no filters, custom sorts, categories, deals, item details, or variant selection. YT and Propain use direct HTTP. Canyon also permits browser/CDP fallback if direct access is blocked. See the [manufacturer research](providers/manufacturers-research.md) for verified sources and fixture notes.
+
+XSPO searches the German ski and outdoor catalog over direct HTTP, without an account or browser:
+
+```sh
+ECOM_MARKET_LANGUAGE=de ecom search "atomic" --provider xspo
+ECOM_MARKET_LANGUAGE=de ecom search "atomic" --provider xspo --page 2 --page-size 12 -o table
+```
+
+XSPO requires country `DE` and language `de`; the repository's default country is already DE. Pages 1 to 1000 use size 12. Follow `page.has_next`. Prices include German VAT and exclude shipping; other requested currencies produce `currency_unavailable`. A product with differing active-variant prices returns the minimum as a starting price, a `price_range`, and `provider_data.xspo.starting_price: true`. Availability remains unknown. Search does not quote a configured ski/binding set or selected size. Filters, custom sorts, categories, brands, deals, item details, variant selection, and shipping inclusion are unsupported. XSPO's firewall can restrict access; this Provider uses HTTP only. See the [XSPO research](providers/xspo-research.md).
 
 ### Categories
 

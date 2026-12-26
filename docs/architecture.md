@@ -2,7 +2,7 @@
 
 ## 1. Goal
 
-Build `ecom` as a machine-readable CLI for product discovery on one commerce provider at a time. The compiled providers are Bike24, Bike-Discount, BuscoCotxe, Canyon, Propain, Tradeinn, Wallapop, and YT Industries. Each provider can use a different website protocol while it exposes common operations where practical.
+Build `ecom` as a machine-readable CLI for product discovery on one commerce provider at a time. The compiled providers are Bike24, Bike-Discount, BuscoCotxe, Canyon, Propain, Tradeinn, Wallapop, XSPO, and YT Industries. Each provider can use a different website protocol while it exposes common operations where practical.
 
 The principal agent workflow is:
 
@@ -334,6 +334,12 @@ Propain reads English WooCommerce search HTML with Germany selected explicitly. 
 Canyon reads the bikes tab of the English/Spain search HTML through HTTP, with browser/CDP fallback permitted. Its 24-product offsets are normalized to page numbers. Totals come from the selected bikes tab, not the cross-tab heading. Prices come from visible product amounts, not net analytics or monthly financing data.
 
 YT and Canyon use page size 24; all three cap page numbers at 1000 and expose `has_next`. Unsupported markets, filters, sorts, and shipping inclusion fail before resource requests. EUR prices and starting-price qualifications are preserved. See [discovery notes](providers/manufacturers-research.md).
+
+### XSPO
+
+XSPO supports public text search on its German storefront, DE/de/EUR, through Core-owned HTTP transport. It discovers the public Frontic target from the homepage's entry script and posts search JSON through XSPO's same-origin proxy. No account, access key, or browser is required. Pages 1 to 1000 use size 12 and return site totals and next-page metadata.
+
+EUR prices use integer minor units without floating-point conversion. The cheapest active variant supplies the listing price, with a price range and starting-price marker when variant amounts differ. Original prices use the source reference price; availability stays unknown. Unsupported markets, filters, sorts, page sizes, and shipping inclusion fail before resource access. Other requested currencies return EUR with a warning. See the [discovery notes](providers/xspo-research.md).
 
 ## 13. Test Strategy
 

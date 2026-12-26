@@ -13,6 +13,7 @@ import (
 	_ "github.com/kostyay/ecom/providers/propain"
 	_ "github.com/kostyay/ecom/providers/tradeinn"
 	_ "github.com/kostyay/ecom/providers/wallapop"
+	_ "github.com/kostyay/ecom/providers/xspo"
 	_ "github.com/kostyay/ecom/providers/ytindustries"
 )
 

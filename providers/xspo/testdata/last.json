@@ -1,0 +1,172 @@
+{
+  "total": 197,
+  "page": {
+    "last": 17,
+    "limit": 12,
+    "current": 17,
+    "next": null,
+    "prev": 16
+  },
+  "items": [
+    {
+      "key": "59747",
+      "name": "N Stage 10 black",
+      "link": {
+        "href": "https://www.xspo.de/armada-n-stage-10-black-125034"
+      },
+      "supplier": {
+        "label": "Armada"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/50/05/f0/24_stage-10_RD0000076.jpg"
+        }
+      ],
+      "price": {
+        "amount": 11995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 14995
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 11995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 14995,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "59746",
+      "name": "N Strive 16 MN black",
+      "link": {
+        "href": "https://www.xspo.de/armada-n-strive-16-mn-black-124990"
+      },
+      "supplier": {
+        "label": "Armada"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/59/d1/fd/24_strive-16-mn_RD0000054_3.jpg"
+        }
+      ],
+      "price": {
+        "amount": 28995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 33000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 28995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 33000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "57633",
+      "name": "Skisack CLUBLINE TROLLEY BAG black",
+      "link": {
+        "href": "https://www.xspo.de/salomon-skisack-clubline-trolley-bag-black-109533"
+      },
+      "supplier": {
+        "label": "Salomon"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/d0/07/05/24_trolley-bag_C1440400.jpg"
+        }
+      ],
+      "price": {
+        "amount": 13995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 22000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 13995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 22000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "57629",
+      "name": "GO TO SNOW 90L race blue",
+      "link": {
+        "href": "https://www.xspo.de/salomon-go-to-snow-90l-race-blue-109530"
+      },
+      "supplier": {
+        "label": "Salomon"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/31/a1/ef/24_go-to-snow-90l_C2152100.jpg"
+        }
+      ],
+      "price": {
+        "amount": 9995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 18000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 9995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 18000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "50070",
+      "name": "/Atomic/Salomon Stopper Warden MNC 13 black",
+      "link": {
+        "href": "https://www.xspo.de/armadaatomicsalomon-stopper-warden-mnc-13-black-58973"
+      },
+      "supplier": {
+        "label": "Armada"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/26/f7/9b/21_stopper-warden-mnc-13_L351243C90.jpg"
+        }
+      ],
+      "price": {
+        "amount": 795,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 1495
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 795,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 1495,
+            "scales": []
+          }
+        }
+      ]
+    }
+  ]
+}
