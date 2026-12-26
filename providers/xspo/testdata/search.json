@@ -1,0 +1,396 @@
+{
+  "total": 197,
+  "page": {
+    "last": 17,
+    "limit": 12,
+    "current": 1,
+    "next": 2,
+    "prev": null
+  },
+  "items": [
+    {
+      "key": "67408",
+      "name": "Sohlenplatten Kit Hawx Magna ab 26/27 Alpin ISO 5355",
+      "link": {
+        "href": "https://www.xspo.de/atomic-sohlenplatten-kit-hawx-magna-ab-2627-alpin-iso-5355-189364"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/56/14/ef/26_hawx-magna-sohlenplatten_AZE002278001vqfkc62NeKYvh.jpg"
+        }
+      ],
+      "price": {
+        "amount": 3495,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 0
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 3495,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 0,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65628",
+      "name": "Shift² 16 MN bent chetler",
+      "link": {
+        "href": "https://www.xspo.de/atomic-shift-16-mn-bent-chetler-175150"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/91/02/84/26_shift-16-mn_AD5002360.jpg"
+        }
+      ],
+      "price": {
+        "amount": 57995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 65000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 57995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 65000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65627",
+      "name": "Shift² 13 MN black/bronze",
+      "link": {
+        "href": "https://www.xspo.de/atomic-shift-13-mn-blackbronze-175149"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/10/ea/c2/26_shift-13-mn_AD5002378.jpg"
+        }
+      ],
+      "price": {
+        "amount": 48995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 55000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 48995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 55000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65626",
+      "name": "Strive 16 MN bent chetler",
+      "link": {
+        "href": "https://www.xspo.de/atomic-strive-16-mn-bent-chetler-175133"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/08/ae/70/26_strive-16-mn_AD5002386.jpg"
+        }
+      ],
+      "price": {
+        "amount": 28995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 33000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 28995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 33000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65625",
+      "name": "Strive 14 MN bent chetler",
+      "link": {
+        "href": "https://www.xspo.de/atomic-strive-14-mn-bent-chetler-175132"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/c2/9b/50/26_strive-14-mn_AD5002390.jpg"
+        }
+      ],
+      "price": {
+        "amount": 24995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 28000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 24995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 28000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65624",
+      "name": "Strive 14 MN black",
+      "link": {
+        "href": "https://www.xspo.de/atomic-strive-14-mn-black-175126"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/c3/48/83/26_strive-14-mn_AD5002388.jpg"
+        }
+      ],
+      "price": {
+        "amount": 24995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 28000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 24995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 28000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65623",
+      "name": "Strive 14 GW bent chetler",
+      "link": {
+        "href": "https://www.xspo.de/atomic-strive-14-gw-bent-chetler-175120"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/a3/b7/0e/26_strive-14-gw_AD5002396.jpg"
+        }
+      ],
+      "price": {
+        "amount": 20995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 24000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 20995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 24000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65621",
+      "name": "Strive 12 GW bent chetler",
+      "link": {
+        "href": "https://www.xspo.de/atomic-strive-12-gw-bent-chetler-175113"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/79/ca/0a/26_strive-12-gw_AD5002382.jpg"
+        }
+      ],
+      "price": {
+        "amount": 15995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 18000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 15995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 18000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65620",
+      "name": "Strive 12 GW black",
+      "link": {
+        "href": "https://www.xspo.de/atomic-strive-12-gw-black-175112"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/7b/4f/3d/26_strive-12-gw_AD5002380.jpg"
+        }
+      ],
+      "price": {
+        "amount": 15995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 18000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 15995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 18000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65617",
+      "name": "Revent M HD Photo off white",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-m-hd-photo-off-white-175062"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/8f/4d/50/26_revent-m-hd-photo_AN5107098.jpg"
+        }
+      ],
+      "price": {
+        "amount": 13995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 17000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 13995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 17000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65618",
+      "name": "Strive 10 GW black",
+      "link": {
+        "href": "https://www.xspo.de/atomic-strive-10-gw-black-175103"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/9d/83/70/26_strive-10-gw_AD5002354.jpg"
+        }
+      ],
+      "price": {
+        "amount": 13995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 16000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 13995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 16000,
+            "scales": []
+          }
+        }
+      ]
+    },
+    {
+      "key": "65616",
+      "name": "Revent M HD Photo black",
+      "link": {
+        "href": "https://www.xspo.de/atomic-revent-m-hd-photo-black-175061"
+      },
+      "supplier": {
+        "label": "Atomic"
+      },
+      "cover": [
+        {
+          "src": "https://cdn.xspo.de/xspo.public/media/image/0a/59/b8/26_revent-m-hd-photo_AN5107096.jpg"
+        }
+      ],
+      "price": {
+        "amount": 13995,
+        "currency": "EUR",
+        "precision": 2,
+        "ref": 17000
+      },
+      "activeVariants": [
+        {
+          "price": {
+            "amount": 13995,
+            "currency": "EUR",
+            "precision": 2,
+            "ref": 17000,
+            "scales": []
+          }
+        }
+      ]
+    }
+  ]
+}

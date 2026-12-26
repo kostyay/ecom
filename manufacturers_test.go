@@ -25,18 +25,22 @@ func (f manufacturerRoundTripper) RoundTrip(r *http.Request) (*http.Response, er
 func TestManufacturerCLI(t *testing.T) {
 	const specialQuery = `bike & size=M + "quoted"?`
 	for _, test := range []struct {
-		name, directory, country, host, query, id, price string
-		size, requests                                   int
+		name, directory, country, language, host, query, id, price string
+		size, requests                                             int
 	}{
 		{name: "yt-industries", directory: "ytindustries", country: "DE", host: "www.yt-industries.com", query: "capra", id: "018f0a8fb5f47205b57cdb09012b2e43", price: "34.90 €", size: 24, requests: 3},
 		{name: "propain", directory: "propain", country: "DE", host: "www.propain-bikes.com", query: "tyee", id: "619081", price: "5.189,00 €", size: 10, requests: 1},
 		{name: "canyon", directory: "canyon", country: "ES", host: "www.canyon.com", query: "spectral", id: "4378", price: "2.699 €", size: 24, requests: 1},
+		{name: "xspo", directory: "xspo", country: "DE", language: "de", host: "www.xspo.de", query: "atomic", id: "67408", price: "34,95 €", size: 12, requests: 3},
 	} {
 		t.Run(test.name, func(t *testing.T) {
 			directory := t.TempDir()
 			t.Setenv("ECOM_CACHE_PATH", filepath.Join(directory, "cache.db"))
 			t.Setenv("ECOM_MARKET_COUNTRY", test.country)
 			t.Setenv("ECOM_MARKET_LANGUAGE", "en")
+			if test.language != "" {
+				t.Setenv("ECOM_MARKET_LANGUAGE", test.language)
+			}
 			t.Setenv("ECOM_MARKET_CURRENCY", "EUR")
 			t.Setenv("ECOM_NETWORK_REQUESTS_PER_SECOND", "1000")
 			t.Setenv("ECOM_NETWORK_RETRIES", "0")
@@ -55,6 +59,39 @@ func TestManufacturerCLI(t *testing.T) {
 					file = "empty"
 				}
 				switch test.name {
+				case "xspo":
+					file += ".json"
+					if request.URL.RawQuery != "" {
+						return nil, errors.New("unexpected XSPO query parameters")
+					}
+					switch request.URL.Path {
+					case "/", "/_nuxt/entry.js":
+						if request.Method != http.MethodGet {
+							return nil, errors.New("unexpected XSPO asset method")
+						}
+						file = "home.html"
+						if request.URL.Path != "/" {
+							file = "entry.js"
+						}
+					case "/frontic/listing/product/search":
+						if request.Method != http.MethodPost || request.Header.Get("Content-Type") != "application/json" || request.Header.Get("fs-domain") != test.host || request.Header.Get("fs-target-url") != "https://fetch-fixture.frontic.com/listing/product/search" {
+							return nil, errors.New("unexpected XSPO search method or headers")
+						}
+						var body struct {
+							Param  map[string]any `json:"param"`
+							Search string         `json:"search"`
+							Page   int            `json:"page"`
+							Limit  int            `json:"limit"`
+						}
+						if err := json.NewDecoder(request.Body).Decode(&body); err != nil {
+							return nil, err
+						}
+						if body.Param == nil || len(body.Param) != 0 || body.Search != query || body.Page != page || body.Limit != test.size {
+							return nil, errors.New("incorrect serialized XSPO search")
+						}
+					default:
+						return nil, errors.New("unexpected XSPO endpoint")
+					}
 				case "yt-industries":
 					file += ".json"
 					if request.URL.RawQuery != "" {

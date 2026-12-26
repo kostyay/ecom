@@ -1,0 +1,42 @@
+services:
+  mcp:
+    build:
+      context: .
+    env_file:
+      - path: .env
+        required: false
+        format: raw
+    environment:
+      ECOM_MCP_DISABLED_PROVIDERS: bike-discount,bike24,propain,wallapop
+      ECOM_MCP_HOST: commerce.pragmatico.ad
+      XDG_CONFIG_HOME: /tmp
+      XDG_CACHE_HOME: /var/cache/ecom
+    volumes:
+      - cache:/var/cache/ecom
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8000/health"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    networks:
+      tunnel:
+        aliases: [commerce-mcp]
+
+networks:
+  tunnel:
+    external: true
+    name: app_default
+
+volumes:
+  cache:
